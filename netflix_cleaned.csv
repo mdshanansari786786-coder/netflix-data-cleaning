@@ -1,0 +1,11 @@
+show_id,title,type,release_date,country,genre
+s1,Stranger Things,TV Show,2016-07-15,United States,Drama
+s2,Money Heist,TV Show,,spain,Crime
+s3,Dark,TV Show,,Germany,Sci-Fi
+s4,Sacred Games,TV Show,,India,Thriller
+s5,Lupin,Movie,,France,Drama
+s6,Extraction,Movie,,USA,Action
+s7,The Crown,TV Show,,United kingdom,History
+s8,Wednesday,TV Show,,United States,
+s9,RRR,Movie,,india,Action
+s10,Narcos,TV Show,,Colombia,Crime
